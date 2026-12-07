@@ -30,7 +30,8 @@ The base-case DCF estimate is below the reference market price. The valuation de
 
 ## Project files
 
-The Excel model, report, and presentation will be added as this repository is prepared.
+- [Read the valuation report (PDF)](Almarai_Equity_Valuation_Report.pdf)
+- [Download the Excel valuation model](Almarai_Equity_Valuation_Model.xlsx)
 
 ## Author
 
